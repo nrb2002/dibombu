@@ -8,15 +8,45 @@ importers:
 
   .:
     dependencies:
+      class-variance-authority:
+        specifier: link:/class-variance-authority
+        version: link:../../../../../../../../class-variance-authority
+      client:
+        specifier: link:/@prisma/client
+        version: link:../../../../../../../../@prisma/client
+      clsx:
+        specifier: link:/clsx
+        version: link:../../../../../../../../clsx
+      lucide-react:
+        specifier: link:/lucide-react
+        version: link:../../../../../../../../lucide-react
       next:
         specifier: 16.2.10
         version: 16.2.10(@babel/core@7.29.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
+      next-themes:
+        specifier: link:/next-themes
+        version: link:../../../../../../../../next-themes
       react:
         specifier: 19.2.4
         version: 19.2.4
       react-dom:
         specifier: 19.2.4
         version: 19.2.4(react@19.2.4)
+      react-hook-form:
+        specifier: link:/react-hook-form
+        version: link:../../../../../../../../react-hook-form
+      react-query:
+        specifier: link:/@tanstack/react-query
+        version: link:../../../../../../../../@tanstack/react-query
+      resolvers:
+        specifier: link:/@hookform/resolvers
+        version: link:../../../../../../../../@hookform/resolvers
+      tailwind-merge:
+        specifier: link:/tailwind-merge
+        version: link:../../../../../../../../tailwind-merge
+      zod:
+        specifier: ^4.4.3
+        version: 4.4.3
     devDependencies:
       '@tailwindcss/postcss':
         specifier: ^4

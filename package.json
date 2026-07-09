@@ -9,9 +9,19 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "class-variance-authority": "link:/class-variance-authority",
+    "client": "link:/@prisma/client",
+    "clsx": "link:/clsx",
+    "lucide-react": "link:/lucide-react",
     "next": "16.2.10",
+    "next-themes": "link:/next-themes",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "react-hook-form": "link:/react-hook-form",
+    "react-query": "link:/@tanstack/react-query",
+    "resolvers": "link:/@hookform/resolvers",
+    "tailwind-merge": "link:/tailwind-merge",
+    "zod": "^4.4.3"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
